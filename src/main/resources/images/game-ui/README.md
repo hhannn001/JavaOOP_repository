@@ -2,13 +2,13 @@ New object close-ups
 
 These are newly generated illustrations, not crops of the room scene. Text, digits, hint reveal and hit targets are live Swing components. The abandoned generic frame asset is not used.
 
-## drawer.png
+## drawer.png (retired artwork)
 
 Generated with the built-in image_gen tool. Original prompt:
 
 Create a NEW production pixel-art adventure-game close-up asset, not a scene crop or UI frame. One antique walnut drawer FRONT seen straight on, large and horizontally oriented 3:1 silhouette, isolated on transparent background. Entire drawer front occupies x=3%-97%, y=25%-75% of a square canvas. Two ornate antique brass ring pulls left and right, rich worn wood panel grain, carved bevels. At exact canvas center x50% y50%, a brass mechanical combination-lock plate with FOUR identical recessed EMPTY dark number-wheel windows in one horizontal row. Lock plate width about28% canvas width, height14% canvas height. Empty windows will receive live digits in code. This is a highly detailed newly illustrated close view of a real drawer, with intentional 2px pixel clusters and stepped edges, warm amber highlights, deep brown shadows, similar quality to polished 2D pixel-art mystery games. No background, room, UI boxes, buttons, labels, letters, numbers, title, furniture legs, or other drawers. Do not depict a decorative frame. Transparent PNG.
 
-## dial.png
+## dial.png (retired artwork)
 
 Generated with the built-in image_gen tool. Original prompt:
 

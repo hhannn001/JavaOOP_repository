@@ -11,4 +11,4 @@
 
 겹침 그림은 투명 PNG이며 `RoomPanel`이 읽는다. 파일이 없으면 그 단계 그림만 생략하고 로그를 남긴다.
 
-기록보관소와 기계실은 각각 `archive.png`, `engine.png`를 사용한다. 장치는 `archive_*`와 `engine_*` 에셋에서 상태별 그림을 선택한다.
+기록보관소는 `archive.png`와 `archive_*` 장치 이미지를 사용한다. 기계실은 `workshop/engine/background.jpg` 위에 같은 폴더의 `layers.txt`에 지정된 장치 이미지를 겹쳐 그린다.

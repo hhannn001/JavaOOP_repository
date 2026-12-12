@@ -158,13 +158,6 @@ class PropBoard extends JPanel {
         g.drawString(text, left, baseline);
     }
 
-    static void lamp(Graphics2D g, int x, int y, boolean on) {
-        g.setColor(on ? new Color(158, 222, 121) : new Color(104, 48, 34));
-        g.fillOval(x - 9, y - 9, 18, 18);
-        g.setColor(new Color(48, 29, 19));
-        g.drawOval(x - 9, y - 9, 18, 18);
-    }
-
     static final class Control extends JButton {
         private boolean lit;
         private boolean hotspot;

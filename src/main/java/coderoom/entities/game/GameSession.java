@@ -105,7 +105,6 @@ public final class GameSession {
 
     public long userId() { return userId; }
     public long mapId() { return mapId; }
-    public boolean hasHint(int index) { return workshop == null && index < collectedHints; }
 
     public boolean canCollectHint() {
         return workshop == null && clearedSeconds == null && attemptsRemaining > 0

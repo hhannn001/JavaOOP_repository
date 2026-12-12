@@ -164,9 +164,9 @@ public class RoomPanel extends JPanel {
         this.mapId         = mapId;
         this.devices       = mapId == 2 ? ARCHIVE_DEVICES : ENGINE_DEVICES;
         WorkshopRoom configuration = WorkshopRoom.forMap(mapId);
-        this.workshop = configuration == null ? null : new WorkshopScene(configuration);
-        this.background    = workshop != null ? workshop.background() : load(mapId == 2 ? "/images/room/archive.png"
-                : mapId == 3 ? "/images/room/engine.png" : BACKGROUND_PATH);
+        this.workshop   = configuration == null ? null : new WorkshopScene(configuration);
+        this.background = workshop != null ? workshop.background()
+                : load(mapId == 2 ? "/images/room/archive.png" : BACKGROUND_PATH);
         if (mapId == 1) {
             for (int i = 0; i < overlays.length; i++) {
                 overlays[i] = load(OVERLAY_PATHS[i]);
@@ -238,13 +238,6 @@ public class RoomPanel extends JPanel {
                 case 1 -> "archive_cards";
                 case 2 -> "archive_film";
                 default -> "panel";
-            };
-        }
-        if (mapId == 3) {
-            return switch (index) {
-                case 1 -> "engine_valve";
-                case 3 -> "engine_lever";
-                default -> "engine_switch";
             };
         }
         return "panel";
